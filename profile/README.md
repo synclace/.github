@@ -18,4 +18,12 @@ Ready integrations:
 Every customer gets a separate instance, hosted or on their own Windows or Linux server, with its data encrypted, and a
 portal in Greek or English to follow it. Each integration is set up and looked after for the customer.
 
+## Watch the overview
+
+[![Synclace: ERP and e-shop kept in sync (55-second overview)](https://raw.githubusercontent.com/synclace/.github/main/profile/overview-en.jpg)](https://youtu.be/OQfRCAsynko)
+
+55 seconds, silent: [in English](https://youtu.be/OQfRCAsynko) · [στα ελληνικά](https://youtu.be/rV60DI2kcc0)
+
+Find Synclace on [YouTube](https://www.youtube.com/@synclace) · [Product Hunt](https://www.producthunt.com/products/synclace) · [AlternativeTo](https://alternativeto.net/software/synclace/)
+
 Contact: [info@synclace.com](mailto:info@synclace.com) · [synclace.com/contact](https://synclace.com/contact/)
